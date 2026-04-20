@@ -1,0 +1,8 @@
+D:\Codes\ReadyTaskManager\ready_taskmanager_API\obj\Debug\net10.0\ready_taskmanager_API.csproj.AssemblyReference.cache
+D:\Codes\ReadyTaskManager\ready_taskmanager_API\obj\Debug\net10.0\rpswa.dswa.cache.json
+D:\Codes\ReadyTaskManager\ready_taskmanager_API\obj\Debug\net10.0\ready_taskmanager_API.GeneratedMSBuildEditorConfig.editorconfig
+D:\Codes\ReadyTaskManager\ready_taskmanager_API\obj\Debug\net10.0\ready_taskmanager_API.AssemblyInfoInputs.cache
+D:\Codes\ReadyTaskManager\ready_taskmanager_API\obj\Debug\net10.0\ready_taskmanager_API.AssemblyInfo.cs
+D:\Codes\ReadyTaskManager\ready_taskmanager_API\obj\Debug\net10.0\ready_taskmanager_API.csproj.CoreCompileInputs.cache
+D:\Codes\ReadyTaskManager\ready_taskmanager_API\obj\Debug\net10.0\ready_taskmanager_API.MvcApplicationPartsAssemblyInfo.cs
+D:\Codes\ReadyTaskManager\ready_taskmanager_API\obj\Debug\net10.0\ready_taskmanager_API.MvcApplicationPartsAssemblyInfo.cache
